@@ -8,77 +8,97 @@
 </head>
 <body>
   <div class="topbar">
-    <div><a href="#home">Personal</a><a href="#internet">Business</a><a href="#about">About</a></div>
-    <div>Mashruuc tababar | EN | SO</div>
+    <div><a href="#home">Personal</a><a href="#fiber">Business</a><a href="#about">About</a></div>
+    <div><a href="#branches" data-en="Find Branch">Raadi Laan</a><span>*151#</span><button id="lang">EN</button></div>
   </div>
 
   <header>
     <a href="#home" class="logo"><img src="Logo.png" alt="Telesom" onerror="this.replaceWith('Telesom')"></a>
-    <button id="menuBtn" aria-label="Menu">☰</button>
     <nav id="nav">
       <a href="#services">Voice & Data</a>
-      <a href="#services">Services</a>
-      <a href="#services">ZAAD</a>
-      <a href="#internet">Fiber Internet</a>
-      <a href="#contact">Support</a>
-      <a href="#contact" class="sim">Get Sim</a>
+      <a href="#zaad">ZAAD</a>
+      <a href="#fiber">Fiber Internet</a>
+      <a href="#media">Media</a>
+      <a href="#support" data-en="Support">Caawinaad</a>
     </nav>
+    <div class="actions">
+      <a href="#shop">🛒 <b id="count">0</b></a>
+      <a href="#shop" class="btn">Get SIM</a>
+      <button id="menu" aria-label="Menu">☰</button>
+    </div>
   </header>
 
-  <section id="home" class="slider">
-    <button class="arrow" id="prev" aria-label="Hore">‹</button>
-    <div class="slide">
-      <div class="slide-text">
-        <h1 id="heroTitle">Hel eSIM iyo SIM VIP ah</h1>
-        <p id="heroText">Dooro lambarka aad rabtay.</p>
-        <a href="#contact" class="btn">Hadda Dalbo</a>
-        <div id="dots" class="dots"></div>
-      </div>
-    <div class="slide-img"><img id="heroImg" src="hero1.jpg" alt=""></div></div>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1 id="title"></h1>
+      <p id="text"></p>
+      <a href="#shop" class="btn" data-en="Order Now">Hadda Dalbo</a>
+      <div id="dots"></div>
     </div>
-    <button class="arrow" id="next" aria-label="Xiga">›</button>
+    <div class="hero-img"><img id="heroImg" alt="Telesom" fetchpriority="high"></div>
+    <button class="arrow" id="prev" aria-label="Prev">‹</button>
+    <button class="arrow" id="next" aria-label="Next">›</button>
   </section>
+
+  <div class="quick">
+    <a href="#services">📶<span data-en="Data">Xogta</span></a>
+    <a href="#zaad">💸<span>ZAAD</span></a>
+    <a href="#fiber">🌐<span>Fiber</span></a>
+    <a href="#branches">📍<span data-en="Branches">Laamaha</span></a>
+  </div>
 
   <section id="services">
-    <h2>Adeegyadeenna</h2>
-    <div class="grid">
-      <article class="card"><h3>📱 Mobile</h3><p>Wicitaan, fariin iyo xog.</p></article>
-      <article class="card"><h3>💸 ZAAD</h3><p>Lacag dirid iyo bixin fudud.</p></article>
-      <article class="card"><h3>🌐 Fiber</h3><p>Internet xawaare sare leh.</p></article>
-      <article class="card"><h3>☎️ Landline</h3><p>Taleefanka guriga iyo xafiiska.</p></article>
-    </div>
+    <h2 data-en="Our Services">Adeegyadeenna</h2>
+    <div id="tabs" class="tabs"></div>
+    <div id="serviceGrid" class="grid"></div>
   </section>
 
-  <section id="internet" class="alt">
-    <h2>Xirmooyinka Internet-ka</h2>
-    <p>Xawaaraha hoose waa tusaale oo keliya.</p>
-    <div class="grid">
-      <article class="card"><h3>Guri</h3><p class="big">10 Mbps</p></article>
-      <article class="card"><h3>Qoys</h3><p class="big">30 Mbps</p></article>
-      <article class="card"><h3>Ganacsi</h3><p class="big">100 Mbps</p></article>
-    </div>
+  <section id="zaad" class="band">
+    <h2 data-en="ZAAD: Your money in your hand">ZAAD: Lacagtaadu gacantaada</h2>
+    <p data-en="Send, pay and save from your phone. Never share your PIN.">Dir, bixi oo kaydso adigoo taleefankaaga isticmaalaya. PIN-kaaga cidna ha siin.</p>
+    <div class="stats"><div><b data-num="2002">0</b><span data-en="Founded">La aasaasay</span></div><div><b data-num="5">0</b><span>G</span></div></div>
   </section>
 
-  <section id="about">
-    <h2>Nagu Saabsan</h2>
-    <p>Telesom waa shirkad isgaarsiineed oo laga aasaasay Hargeysa sanadkii 2002.</p>
+  <section id="fiber">
+    <h2 data-en="Fiber Internet">Internet-ka Fiber-ka</h2>
+    <p data-en="Speeds below are examples only.">Xawaaraha hoose waa tusaale oo keliya.</p>
+    <div id="plans" class="grid"></div>
   </section>
 
-  <section id="contact" class="alt">
-    <h2>Nala Soo Xiriir</h2>
-    <form id="contactForm">
-      <input type="text" placeholder="Magacaaga" required>
-      <textarea rows="4" placeholder="Fariintaada" required></textarea>
-      <button type="submit" class="btn">Dir Fariinta</button>
-      <p id="formMsg"></p>
+  <section id="shop" class="alt">
+    <h2 data-en="Shop (demo)">Dukaan (tijaabo)</h2>
+    <div id="products" class="grid"></div>
+  </section>
+
+  <section id="branches">
+    <h2 data-en="Find a Branch">Raadi Laan</h2>
+    <input id="search" placeholder="Hargeysa...">
+    <div id="branchList" class="grid"></div>
+  </section>
+
+  <section id="media" class="alt">
+    <h2>Media</h2>
+    <div id="news" class="grid"></div>
+  </section>
+
+  <section id="support">
+    <h2 data-en="Common Questions">Su'aalaha Badanaa</h2>
+    <details><summary data-en="How do I get a SIM?">Sidee SIM ku helaa?</summary><p data-en="Visit a branch with your ID.">Booqo laan adigoo wata aqoonsigaaga.</p></details>
+    <details><summary data-en="What is eSIM?">Waa maxay eSIM?</summary><p data-en="A digital SIM built into your phone.">SIM dijitaal ah oo taleefanka ku dhex jira.</p></details>
+    <form id="form">
+      <input placeholder="Magacaaga / Name" required>
+      <textarea rows="3" placeholder="Fariin / Message" required></textarea>
+      <button class="btn" data-en="Send">Dir</button>
+      <p id="msg"></p>
     </form>
   </section>
 
   <footer>
     <p>© <span id="year"></span> | Developed by <strong>Suhaib Mohamed Abdi</strong></p>
-    <p>Ma aha website-ka rasmiga ah ee Telesom. Magaca iyo logo-ga waxaa iska leh Telesom.</p>
-    <a href="#home">↑ Kor u noqo</a>
+    <p data-en="Practice project. Not the official Telesom website. Name and logo belong to Telesom.">Mashruuc tababar. Ma aha website-ka rasmiga ah ee Telesom. Magaca iyo logo-ga Telesom ayaa leh.</p>
   </footer>
+
+  <div class="bottom"><a href="#home">🏠<span>Home</span></a><a href="#services">📶<span>Data</span></a><a href="#zaad">💸<span>ZAAD</span></a><a href="#shop">🛒<span>Shop</span></a></div>
 
   <script src="script.js"></script>
 </body>
