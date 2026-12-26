@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telesom | Mashruuc Tababar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">
+    <div><a href="#home">Personal</a><a href="#internet">Business</a><a href="#about">About</a></div>
+    <div>Mashruuc tababar | EN | SO</div>
+  </div>
+
+  <header>
+    <a href="#home" class="logo"><img src="Logo.png" alt="Telesom" onerror="this.replaceWith('Telesom')"></a>
+    <button id="menuBtn" aria-label="Menu">☰</button>
+    <nav id="nav">
+      <a href="#services">Voice & Data</a>
+      <a href="#services">Services</a>
+      <a href="#services">ZAAD</a>
+      <a href="#internet">Fiber Internet</a>
+      <a href="#contact">Support</a>
+      <a href="#contact" class="sim">Get Sim</a>
+    </nav>
+  </header>
+
+  <section id="home" class="slider">
+    <button class="arrow" id="prev" aria-label="Hore">‹</button>
+    <div class="slide">
+      <div class="slide-text">
+        <h1 id="heroTitle">Hel eSIM iyo SIM VIP ah</h1>
+        <p id="heroText">Dooro lambarka aad rabtay.</p>
+        <a href="#contact" class="btn">Hadda Dalbo</a>
+        <div id="dots" class="dots"></div>
+      </div>
+    <div class="slide-img"><img id="heroImg" src="hero1.png" alt=""></div></div>
+    </div>
+    <button class="arrow" id="next" aria-label="Xiga">›</button>
+  </section>
+
+  <section id="services">
+    <h2>Adeegyadeenna</h2>
+    <div class="grid">
+      <article class="card"><h3>📱 Mobile</h3><p>Wicitaan, fariin iyo xog.</p></article>
+      <article class="card"><h3>💸 ZAAD</h3><p>Lacag dirid iyo bixin fudud.</p></article>
+      <article class="card"><h3>🌐 Fiber</h3><p>Internet xawaare sare leh.</p></article>
+      <article class="card"><h3>☎️ Landline</h3><p>Taleefanka guriga iyo xafiiska.</p></article>
+    </div>
+  </section>
+
+  <section id="internet" class="alt">
+    <h2>Xirmooyinka Internet-ka</h2>
+    <p>Xawaaraha hoose waa tusaale oo keliya.</p>
+    <div class="grid">
+      <article class="card"><h3>Guri</h3><p class="big">10 Mbps</p></article>
+      <article class="card"><h3>Qoys</h3><p class="big">30 Mbps</p></article>
+      <article class="card"><h3>Ganacsi</h3><p class="big">100 Mbps</p></article>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Nagu Saabsan</h2>
+    <p>Telesom waa shirkad isgaarsiineed oo laga aasaasay Hargeysa sanadkii 2002.</p>
+  </section>
+
+  <section id="contact" class="alt">
+    <h2>Nala Soo Xiriir</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Magacaaga" required>
+      <textarea rows="4" placeholder="Fariintaada" required></textarea>
+      <button type="submit" class="btn">Dir Fariinta</button>
+      <p id="formMsg"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> | Developed by <strong>Suhaib Mohamed Abdi</strong></p>
+    <p>Ma aha website-ka rasmiga ah ee Telesom. Magaca iyo logo-ga waxaa iska leh Telesom.</p>
+    <a href="#home">↑ Kor u noqo</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
